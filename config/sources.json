@@ -1,0 +1,1652 @@
+{
+ "_note": "Curated boards merged from hemant2ai's MIT-licensed radars (see NOTICE). Team sizes intentionally omitted: only YC-reported sizes are shown.",
+ "yc": {
+  "url": "https://yc-oss.github.io/api/companies/hiring.json",
+  "min_year": 2022,
+  "max_team": 150
+ },
+ "boards": [
+  {
+   "ats": "ashby",
+   "slug": "bolna",
+   "name": "Bolna AI",
+   "website": "https://www.bolna.ai",
+   "one_liner": "Conversational voice AI agents built for India & global workflows",
+   "stage": "Seed",
+   "backers": "Y Combinator",
+   "ecosystem": "YC India",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "bureau",
+   "name": "Bureau",
+   "website": "https://bureau.id",
+   "one_liner": "No-code identity, fraud & device intelligence for Indian fintech",
+   "stage": "Series B",
+   "backers": "Sorenson / Quona / Blume",
+   "ecosystem": "VC / Fintech",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "cardboard",
+   "name": "Cardboard",
+   "website": "https://www.ycombinator.com/companies/cardboard",
+   "one_liner": "AI-native video editing & agentic workflows built from Bengaluru",
+   "stage": "Seed",
+   "backers": "Y Combinator",
+   "ecosystem": "YC India",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "claylabs",
+   "name": "Clay",
+   "website": "https://clay.com",
+   "one_liner": "AI data enrichment & GTM automation engine",
+   "stage": "Series B",
+   "backers": "Sequoia / First Round",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "ashby",
+   "slug": "cognition",
+   "name": "Cognition (Devin)",
+   "website": "https://cognition.ai",
+   "one_liner": "Autonomous AI software engineering systems",
+   "stage": "Series A",
+   "backers": "Founders Fund / Khosla",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "ashby",
+   "slug": "composio",
+   "name": "Composio",
+   "website": "https://composio.dev",
+   "one_liner": "Tooling & auth infrastructure for AI agents",
+   "stage": "Seed",
+   "backers": "Elevation / Lightspeed",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "lever",
+   "slug": "cred",
+   "name": "CRED",
+   "website": "https://cred.club",
+   "one_liner": "High-trust credit, fintech & payments ecosystem",
+   "stage": "Unicorn / Scaleup",
+   "backers": "Peak XV / Ribbit / Tiger",
+   "ecosystem": "Scaleup / Fintech",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "cursor",
+   "name": "Cursor",
+   "website": "https://cursor.com",
+   "one_liner": "AI-native code editor & software creation environment",
+   "stage": "Series B+",
+   "backers": "a16z / Thrive",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "devrev",
+   "name": "DevRev",
+   "website": "https://devrev.ai",
+   "one_liner": "AI-native customer support & developer CRM",
+   "stage": "Series A/B",
+   "backers": "Khosla / Lightspeed",
+   "ecosystem": "VC / AI",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "e2b",
+   "name": "E2B",
+   "website": "https://e2b.dev",
+   "one_liner": "Open-source cloud sandboxes for AI agents",
+   "stage": "Seed",
+   "backers": "Y Combinator / Angels",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "ashby",
+   "slug": "elevenlabs",
+   "name": "ElevenLabs",
+   "website": "https://elevenlabs.io",
+   "one_liner": "Frontier voice & conversational audio AI",
+   "stage": "Series B+",
+   "backers": "a16z / Sequoia",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "lever",
+   "slug": "fampay",
+   "name": "FamPay",
+   "website": "https://fampay.in",
+   "one_liner": "Gen-Z digital payments & UPI app",
+   "stage": "Series A",
+   "backers": "Y Combinator / Peak XV / Elevation",
+   "ecosystem": "YC India",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "lever",
+   "slug": "fi",
+   "name": "Fi Money",
+   "website": "https://fi.money",
+   "one_liner": "Neo-banking & personal wealth app for salaried India",
+   "stage": "Series B/C",
+   "backers": "Peak XV / Ribbit",
+   "ecosystem": "Scaleup / Fintech",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "firecrawl",
+   "name": "Firecrawl (Mendable)",
+   "website": "https://firecrawl.dev",
+   "one_liner": "Turn entire websites into LLM-ready markdown APIs",
+   "stage": "Seed",
+   "backers": "Y Combinator / Nexus",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "grafanalabs",
+   "name": "Grafana Labs",
+   "website": "https://grafana.com",
+   "one_liner": "Open-source observability & telemetry stack",
+   "stage": "Growth",
+   "backers": "Lightspeed / Sequoia",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "groww",
+   "name": "Groww",
+   "website": "https://groww.in",
+   "one_liner": "India retail investing & wealth platform",
+   "stage": "Unicorn / Scaleup",
+   "backers": "YC / Peak XV / Tiger",
+   "ecosystem": "Scaleup / Fintech",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "harvey",
+   "name": "Harvey",
+   "website": "https://harvey.ai",
+   "one_liner": "Generative AI platform for legal & enterprise workflows",
+   "stage": "Series B",
+   "backers": "Sequoia / OpenAI",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "ashby",
+   "slug": "linear",
+   "name": "Linear",
+   "website": "https://linear.app",
+   "one_liner": "Purpose-built tool for modern software teams",
+   "stage": "Series B",
+   "backers": "Sequoia / Accel",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "lever",
+   "slug": "meesho",
+   "name": "Meesho",
+   "website": "https://www.meesho.io",
+   "one_liner": "India's largest value social e-commerce marketplace",
+   "stage": "Unicorn / Scaleup",
+   "backers": "Elevation / Peak XV / SoftBank",
+   "ecosystem": "Scaleup / YC Alumni",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "modal",
+   "name": "Modal Labs",
+   "website": "https://modal.com",
+   "one_liner": "Serverless Python cloud compute for AI/ML workloads",
+   "stage": "Series A/B",
+   "backers": "Redpoint / Amplify",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "observeai",
+   "name": "Observe.AI",
+   "website": "https://www.observe.ai",
+   "one_liner": "Voice AI & conversation intelligence platform for contact centers",
+   "stage": "Series C",
+   "backers": "SoftBank / Nexus / Scale",
+   "ecosystem": "VC / AI",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "plane",
+   "name": "Plane",
+   "website": "https://plane.so",
+   "one_liner": "Open-source Jira & Linear alternative built from Bengaluru",
+   "stage": "Series A",
+   "backers": "Peak XV Surge / OSS",
+   "ecosystem": "Peak XV Surge",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "posthog",
+   "name": "PostHog",
+   "website": "https://posthog.com",
+   "one_liner": "Open-source developer platform & product analytics",
+   "stage": "Series B",
+   "backers": "Y Combinator / GV",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "razorpaysoftwareprivatelimited",
+   "name": "Razorpay",
+   "website": "https://razorpay.com/jobs/",
+   "one_liner": "India's full-stack payments & neo-banking API infrastructure",
+   "stage": "Unicorn / Scaleup",
+   "backers": "YC / Peak XV / Tiger",
+   "ecosystem": "Scaleup / Fintech",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "replit",
+   "name": "Replit",
+   "website": "https://replit.com",
+   "one_liner": "Agentic software creation & cloud IDE",
+   "stage": "Series B+",
+   "backers": "a16z / Coatue",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "ashby",
+   "slug": "resend",
+   "name": "Resend",
+   "website": "https://resend.com",
+   "one_liner": "Modern email API built for developers",
+   "stage": "Seed / Series A",
+   "backers": "Y Combinator / a16z",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "ashby",
+   "slug": "sarvam",
+   "name": "Sarvam AI",
+   "website": "https://www.sarvam.ai",
+   "one_liner": "Full-stack Sovereign & Indic foundational AI platform",
+   "stage": "Series A",
+   "backers": "Lightspeed / Peak XV",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "ashby",
+   "slug": "signoz",
+   "name": "SigNoz",
+   "website": "https://signoz.io",
+   "one_liner": "Open-source OpenTelemetry observability & APM platform",
+   "stage": "Series A",
+   "backers": "Y Combinator / Nexus",
+   "ecosystem": "YC India",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "slice",
+   "name": "Slice",
+   "website": "https://www.sliceit.com",
+   "one_liner": "Consumer fintech & UPI payments banking",
+   "stage": "Unicorn / Scaleup",
+   "backers": "Tiger Global / Blume",
+   "ecosystem": "Scaleup / Fintech",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "keka",
+   "slug": "slurrp",
+   "name": "Slurrp Farm",
+   "website": "https://slurrpfarm.com",
+   "one_liner": "Millet-based clean children's food & nutrition brand",
+   "stage": "Series B",
+   "backers": "Fireside Ventures / Peak XV",
+   "ecosystem": "VC Backed",
+   "city": "Delhi NCR"
+  },
+  {
+   "ats": "ashby",
+   "slug": "smallest",
+   "name": "Smallest.ai",
+   "website": "https://smallest.ai",
+   "one_liner": "Ultra-low latency voice AI models & enterprise agents",
+   "stage": "Seed",
+   "backers": "3One4 / Peak XV Surge",
+   "ecosystem": "Peak XV Surge",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "keka",
+   "slug": "snitch",
+   "name": "Snitch (Shark Tank S2)",
+   "website": "https://www.snitch.co.in",
+   "one_liner": "Fast-growing men's D2C fashion startup backed on Shark Tank India",
+   "stage": "Series A",
+   "backers": "All Sharks + SWC Global",
+   "ecosystem": "Shark Tank India",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "ashby",
+   "slug": "supabase",
+   "name": "Supabase",
+   "website": "https://supabase.com",
+   "one_liner": "Open-source Postgres developer platform",
+   "stage": "Series B",
+   "backers": "Y Combinator / Coatue / Peak XV",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "keka",
+   "slug": "tartanhq",
+   "name": "TartanHQ",
+   "website": "https://www.tartanhq.com",
+   "one_liner": "Real-time payroll, income verification & HRMS API infrastructure",
+   "stage": "Seed / Pre-Series A",
+   "backers": "500 Global / InfoEdge",
+   "ecosystem": "VC / Fintech",
+   "city": "Delhi NCR"
+  },
+  {
+   "ats": "ashby",
+   "slug": "triggerdev",
+   "name": "Trigger.dev",
+   "website": "https://trigger.dev",
+   "one_liner": "Open-source background jobs & workflows for AI apps",
+   "stage": "Seed",
+   "backers": "Y Combinator",
+   "ecosystem": "Global VC",
+   "city": ""
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "truefoundry",
+   "name": "TrueFoundry",
+   "website": "https://www.truefoundry.com",
+   "one_liner": "Enterprise LLM gateway & Kubernetes ML deployment platform",
+   "stage": "Series A",
+   "backers": "Peak XV Surge / Eniac",
+   "ecosystem": "Peak XV Surge",
+   "city": "Bengaluru"
+  },
+  {
+   "ats": "greenhouse",
+   "slug": "vercel",
+   "name": "Vercel",
+   "website": "https://vercel.com",
+   "one_liner": "Frontend Cloud, Next.js & AI SDK infrastructure",
+   "stage": "Series C",
+   "backers": "Accel / GV",
+   "ecosystem": "Global VC",
+   "city": ""
+  }
+ ],
+ "companies": [
+  {
+   "name": "STAGE (Shark Tank S2)",
+   "website": "https://www.stage.in",
+   "career_url": "https://www.stage.in",
+   "one_liner": "Dialect-based hyperlocal OTT streaming backed on Shark Tank India",
+   "stage": "Series A/B",
+   "backers": "Peyush / Aman / Namita + Blume",
+   "ecosystem": "Shark Tank India",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "Perfora (Shark Tank S2)",
+   "website": "https://perforacare.com",
+   "career_url": "https://perforacare.com",
+   "one_liner": "Modern oral-care brand backed by 3 sharks on Shark Tank India",
+   "stage": "Seed / Pre-Series A",
+   "backers": "Vineeta / Peyush / Namita + Sauce.vc",
+   "ecosystem": "Shark Tank India",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "Bummer (Shark Tank S1)",
+   "website": "https://bummer.in",
+   "career_url": "https://bummer.in",
+   "one_liner": "Micro-modal comfortwear D2C brand backed on Shark Tank India S1",
+   "stage": "Seed",
+   "backers": "Aman Gupta / Namita Thapar + Fluid Ventures",
+   "ecosystem": "Shark Tank India",
+   "city": "Gujarat"
+  },
+  {
+   "name": "Hammer Lifestyle (Shark Tank S1)",
+   "website": "https://hammeronline.in",
+   "career_url": "https://hammeronline.in",
+   "one_liner": "Audio & wearable electronics brand backed by Aman Gupta on Shark Tank India",
+   "stage": "Seed / Growth",
+   "backers": "Aman Gupta (boAt)",
+   "ecosystem": "Shark Tank India",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "Skippi Ice Pops (Shark Tank S1)",
+   "website": "https://skippi.in",
+   "career_url": "https://skippi.in",
+   "one_liner": "India's first ice-pop brand with an all-shark deal on Shark Tank India S1",
+   "stage": "Seed / Pre-Series A",
+   "backers": "All Sharks (S1) + Hysea",
+   "ecosystem": "Shark Tank India",
+   "city": "Hyderabad"
+  },
+  {
+   "name": "Beyond Snack (Shark Tank S1)",
+   "website": "https://www.beyondsnack.in",
+   "career_url": "https://www.beyondsnack.in",
+   "one_liner": "Kerala banana-chip consumer brand scaled globally after Shark Tank India",
+   "stage": "Series A",
+   "backers": "Aman Gupta / Ashneer + Nabventures",
+   "ecosystem": "Shark Tank India",
+   "city": "Mumbai"
+  },
+  {
+   "name": "Get-A-Whey (Shark Tank S1)",
+   "website": "https://getawhey.in",
+   "career_url": "https://getawhey.in",
+   "one_liner": "High-protein low-sugar ice cream backed on Shark Tank India",
+   "stage": "Seed / Growth",
+   "backers": "Aman / Vineeta / Ashneer",
+   "ecosystem": "Shark Tank India",
+   "city": "Mumbai"
+  },
+  {
+   "name": "Conscious Chemist (Shark Tank)",
+   "website": "https://consciouschemist.com",
+   "career_url": "https://consciouschemist.com",
+   "one_liner": "Clean actives skincare D2C startup featured on Shark Tank India",
+   "stage": "Seed / Pre-Series A",
+   "backers": "D2C Beauty Skincare",
+   "ecosystem": "Shark Tank India",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "Cinnamon Kitchen (Shark Tank S3)",
+   "website": "https://www.cinnamonkitchen.in",
+   "career_url": "https://www.cinnamonkitchen.in",
+   "one_liner": "Plant-based PCOS-friendly healthy snacks backed on Shark Tank India S3",
+   "stage": "Seed",
+   "backers": "Aman Gupta",
+   "ecosystem": "Shark Tank India",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "AdilQadri Fragrances (Shark Tank S3)",
+   "website": "https://www.adilqadri.com",
+   "career_url": "https://www.adilqadri.com",
+   "one_liner": "Attar & D2C luxury perfume brand backed by Vineeta Singh on S3",
+   "stage": "Series A",
+   "backers": "Vineeta Singh",
+   "ecosystem": "Shark Tank India",
+   "city": "Gujarat"
+  },
+  {
+   "name": "Blix (Shark Tank S3)",
+   "website": "https://blix.in",
+   "career_url": "https://blix.in",
+   "one_liner": "STEM robotics kits & mechanical engineering toys backed on S3",
+   "stage": "Seed",
+   "backers": "Aman / Ritesh Agarwal",
+   "ecosystem": "Shark Tank India",
+   "city": "Mumbai"
+  },
+  {
+   "name": "RodBez (Shark Tank S3)",
+   "website": "https://www.rodbez.com",
+   "career_url": "https://www.rodbez.com",
+   "one_liner": "Intercity one-way taxi & rural mobility startup from Bihar",
+   "stage": "Seed",
+   "backers": "Ritesh Agarwal / Vineeta",
+   "ecosystem": "Shark Tank India",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "CarDekho Group (Amit Jain)",
+   "website": "https://www.cardekho.com",
+   "career_url": "https://www.cardekho.com",
+   "one_liner": "Full-stack auto-tech, insurance & fintech led by Shark Tank judge Amit Jain",
+   "stage": "Unicorn / Scaleup",
+   "backers": "Peak XV / Hillhouse / Amit Jain",
+   "ecosystem": "Shark Tank India",
+   "city": "Jaipur"
+  },
+  {
+   "name": "Lenskart (Peyush Bansal)",
+   "website": "https://www.lenskart.com",
+   "career_url": "https://www.lenskart.com/careers",
+   "one_liner": "Omnichannel eyewear giant led by Shark Tank India judge Peyush Bansal",
+   "stage": "Unicorn / Scaleup",
+   "backers": "SoftBank / Alpha Wave / Peyush Bansal",
+   "ecosystem": "Shark Tank India",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "O3 Security (WTFund)",
+   "website": "https://wtfund.in",
+   "career_url": "https://wtfund.in",
+   "one_liner": "Young founder cybersecurity startup backed by Nikhil Kamath's WTFund",
+   "stage": "Pre-Seed",
+   "backers": "WTFund ₹20L Non-Dilutive Grant",
+   "ecosystem": "WTFund (≤25)",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "Turocrates AI (WTFund)",
+   "website": "https://wtfund.in",
+   "career_url": "https://wtfund.in",
+   "one_liner": "Under-25 founders building applied AI workflows in Nikhil Kamath's WTFund",
+   "stage": "Pre-Seed",
+   "backers": "WTFund ₹20L Non-Dilutive Grant",
+   "ecosystem": "WTFund (≤25)",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "Bloom Rehab (WTFund)",
+   "website": "https://wtfund.in",
+   "career_url": "https://wtfund.in",
+   "one_liner": "Accessible rehabilitation health-tech supported by WTFund",
+   "stage": "Pre-Seed",
+   "backers": "WTFund ₹20L Non-Dilutive Grant",
+   "ecosystem": "WTFund (≤25)",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "Prava (WTFund)",
+   "website": "https://wtfund.in",
+   "career_url": "https://wtfund.in",
+   "one_liner": "Youth-founded WTFund grantee building 0-to-1 from India",
+   "stage": "Pre-Seed",
+   "backers": "WTFund ₹20L Non-Dilutive Grant",
+   "ecosystem": "WTFund (≤25)",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "InnerGize (WTFund)",
+   "website": "https://wtfund.in",
+   "career_url": "https://wtfund.in",
+   "one_liner": "Mental wellness & vagus-nerve wearable tech backed by WTFund",
+   "stage": "Pre-Seed",
+   "backers": "WTFund ₹20L Non-Dilutive Grant",
+   "ecosystem": "WTFund (≤25)",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "Aloe Ecell",
+   "website": "https://bharatkesuperfounders.com",
+   "career_url": "https://bharatkesuperfounders.com",
+   "one_liner": "Eco-friendly aloe-vera non-toxic batteries featured on Bharat Ke Super Founders",
+   "stage": "Seed",
+   "backers": "Bharat Ke Super Founders (MX Player)",
+   "ecosystem": "Bharat Ke Super Founders",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "CRASTE",
+   "website": "https://bharatkesuperfounders.com",
+   "career_url": "https://bharatkesuperfounders.com",
+   "one_liner": "Crop-residue sustainable packaging & green materials startup",
+   "stage": "Seed",
+   "backers": "Bharat Ke Super Founders (MX Player)",
+   "ecosystem": "Bharat Ke Super Founders",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "Digital Labour Chowk",
+   "website": "https://bharatkesuperfounders.com",
+   "career_url": "https://bharatkesuperfounders.com",
+   "one_liner": "Organizing construction workers & contractors featured on Bharat Ke Super Founders",
+   "stage": "Seed",
+   "backers": "Bharat Ke Super Founders (MX Player)",
+   "ecosystem": "Bharat Ke Super Founders",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "CloudTailor",
+   "website": "https://www.cloudtailor.com",
+   "career_url": "https://www.cloudtailor.com",
+   "one_liner": "Tech-enabled women's personalized tailoring featured on Pitch To Get Rich",
+   "stage": "Seed",
+   "backers": "Fashion Entrepreneur Fund (FEF)",
+   "ecosystem": "Pitch To Get Rich",
+   "city": "Hyderabad"
+  },
+  {
+   "name": "Philocaly",
+   "website": "https://philocaly.in",
+   "career_url": "https://philocaly.in",
+   "one_liner": "Bespoke Indian menswear & contemporary craft featured on Pitch To Get Rich",
+   "stage": "Seed",
+   "backers": "Fashion Entrepreneur Fund (FEF)",
+   "ecosystem": "Pitch To Get Rich",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "Dmodot",
+   "website": "https://dmodot.in",
+   "career_url": "https://dmodot.in",
+   "one_liner": "Handcrafted Indian leather footwear label featured on Pitch To Get Rich",
+   "stage": "Seed",
+   "backers": "Fashion Entrepreneur Fund (FEF)",
+   "ecosystem": "Pitch To Get Rich",
+   "city": "Mumbai"
+  },
+  {
+   "name": "Rocketlane",
+   "website": "https://www.rocketlane.com",
+   "career_url": "https://www.rocketlane.com",
+   "one_liner": "Customer onboarding & PSA platform built from Chennai",
+   "stage": "",
+   "backers": "Matrix / 8VC / Nexus",
+   "ecosystem": "VC Backed",
+   "city": "Chennai"
+  },
+  {
+   "name": "Sprinto",
+   "website": "https://sprinto.com",
+   "career_url": "https://sprinto.com",
+   "one_liner": "Automated SOC2 / ISO compliance platform built from Bengaluru",
+   "stage": "",
+   "backers": "Accel / Elevation / Blume",
+   "ecosystem": "VC Backed",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "Blue Tokai Coffee",
+   "website": "https://bluetokaicoffee.com",
+   "career_url": "https://bluetokaicoffee.com",
+   "one_liner": "India's specialty coffee roaster & tech-enabled cafe chain",
+   "stage": "",
+   "backers": "A91 Partners / Anicut / Peak XV",
+   "ecosystem": "D2C / VC Backed",
+   "city": "Delhi NCR"
+  },
+  {
+   "name": "BrowserStack",
+   "website": "https://www.browserstack.com",
+   "career_url": "https://www.browserstack.com/careers",
+   "one_liner": "World's leading real-device cloud testing platform built from Mumbai",
+   "stage": "Unicorn / Scaleup",
+   "backers": "Accel / BOND",
+   "ecosystem": "Scaleup / DevTools",
+   "city": "Mumbai"
+  },
+  {
+   "name": "Atomicwork",
+   "website": "https://www.atomicwork.com",
+   "career_url": "https://www.atomicwork.com/",
+   "one_liner": "Agentic IT & workplace service management platform",
+   "stage": "",
+   "backers": "Accel / Peak XV / Storm",
+   "ecosystem": "VC Backed",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "Setu (Pine Labs)",
+   "website": "https://setu.co",
+   "career_url": "https://setu.co/careers/",
+   "one_liner": "Open banking, BBPS, ONDC & Account Aggregator API infrastructure",
+   "stage": "",
+   "backers": "Lightspeed / Falcon Edge",
+   "ecosystem": "VC Backed",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "Jupiter Money",
+   "website": "https://jupiter.money",
+   "career_url": "https://jupiter.money/careers/",
+   "one_liner": "Digital consumer banking, mutual funds & credit cards",
+   "stage": "",
+   "backers": "Peak XV / Tiger / QED",
+   "ecosystem": "Scaleup / Fintech",
+   "city": "Bengaluru"
+  },
+  {
+   "name": "Neysa AI",
+   "website": "https://neysa.ai",
+   "career_url": "https://neysa.ai/",
+   "one_liner": "Indian GPU AI acceleration cloud platform",
+   "stage": "",
+   "backers": "Z47 (Matrix) / Nexus / NTT",
+   "ecosystem": "VC / AI",
+   "city": "Mumbai"
+  }
+ ],
+ "funding_feeds": [
+  {
+   "name": "TechCrunch Venture",
+   "url": "https://techcrunch.com/category/venture/feed/",
+   "region": "US / Global"
+  },
+  {
+   "name": "Crunchbase News",
+   "url": "https://news.crunchbase.com/feed/",
+   "region": "US / Global"
+  },
+  {
+   "name": "PR Newswire VC",
+   "url": "https://www.prnewswire.com/rss/financial-services-latest-news/venture-capital-list.rss",
+   "region": "US / Global"
+  },
+  {
+   "name": "Tech Funding News",
+   "url": "https://techfundingnews.com/feed/",
+   "region": "UK / Europe / US"
+  },
+  {
+   "name": "Sifted",
+   "url": "https://sifted.eu/feed",
+   "region": "Europe"
+  },
+  {
+   "name": "EU-Startups",
+   "url": "https://www.eu-startups.com/feed/",
+   "region": "Europe"
+  },
+  {
+   "name": "Tech.eu",
+   "url": "https://tech.eu/feed/",
+   "region": "Europe"
+  },
+  {
+   "name": "Inc42",
+   "url": "https://inc42.com/feed/",
+   "region": "India"
+  },
+  {
+   "name": "Entrackr",
+   "url": "https://entrackr.com/rss",
+   "region": "India"
+  },
+  {
+   "name": "YourStory",
+   "url": "https://yourstory.com/feed",
+   "region": "India"
+  },
+  {
+   "name": "e27",
+   "url": "https://e27.co/feed/",
+   "region": "Southeast Asia"
+  },
+  {
+   "name": "LatamList",
+   "url": "https://latamlist.com/feed/",
+   "region": "Latin America"
+  },
+  {
+   "name": "Disrupt Africa",
+   "url": "https://disrupt-africa.com/feed/",
+   "region": "Africa"
+  }
+ ],
+ "hn": {
+  "search": "https://hn.algolia.com/api/v1/search_by_date?query=%22Ask%20HN%3A%20Who%20is%20hiring%22&tags=story,author_whoishiring&hitsPerPage=3",
+  "item": "https://hn.algolia.com/api/v1/items/{id}"
+ },
+ "watchlist": [
+  {
+   "name": "OpenAI",
+   "website": "https://openai.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Anthropic",
+   "website": "https://anthropic.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Perplexity",
+   "website": "https://perplexity.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Cursor",
+   "website": "https://cursor.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "ElevenLabs",
+   "website": "https://elevenlabs.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Mistral AI",
+   "website": "https://mistral.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Cohere",
+   "website": "https://cohere.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Replit",
+   "website": "https://replit.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Vercel",
+   "website": "https://vercel.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Supabase",
+   "website": "https://supabase.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "PostHog",
+   "website": "https://posthog.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Ramp",
+   "website": "https://ramp.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Linear",
+   "website": "https://linear.app",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Clay",
+   "website": "https://clay.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Glean",
+   "website": "https://glean.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Harvey",
+   "website": "https://harvey.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Decagon",
+   "website": "https://decagon.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Sierra",
+   "website": "https://sierra.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Lovable",
+   "website": "https://lovable.dev",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "n8n",
+   "website": "https://n8n.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "LangChain",
+   "website": "https://langchain.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Pinecone",
+   "website": "https://pinecone.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Weaviate",
+   "website": "https://weaviate.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Modal",
+   "website": "https://modal.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Baseten",
+   "website": "https://baseten.co",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Together AI",
+   "website": "https://together.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Fireworks AI",
+   "website": "https://fireworks.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Runway",
+   "website": "https://runwayml.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Synthesia",
+   "website": "https://synthesia.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Deel",
+   "website": "https://deel.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Mercor",
+   "website": "https://mercor.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Hebbia",
+   "website": "https://hebbia.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Writer",
+   "website": "https://writer.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Jasper",
+   "website": "https://jasper.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Hex",
+   "website": "https://hex.tech",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Retool",
+   "website": "https://retool.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Notion",
+   "website": "https://notion.so",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Airtable",
+   "website": "https://airtable.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Zapier",
+   "website": "https://zapier.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Attio",
+   "website": "https://attio.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Granola",
+   "website": "https://granola.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Abridge",
+   "website": "https://abridge.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Ambience Healthcare",
+   "website": "https://ambiencehealthcare.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Hippocratic AI",
+   "website": "https://hippocraticai.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Cognition",
+   "website": "https://cognition.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Factory",
+   "website": "https://factory.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Codeium",
+   "website": "https://codeium.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Magic",
+   "website": "https://magic.dev",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Poolside",
+   "website": "https://poolside.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Physical Intelligence",
+   "website": "https://physicalintelligence.company",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Skild AI",
+   "website": "https://skild.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Figure",
+   "website": "https://figure.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Anduril",
+   "website": "https://anduril.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Scale AI",
+   "website": "https://scale.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Snorkel AI",
+   "website": "https://snorkel.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Labelbox",
+   "website": "https://labelbox.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Weights & Biases",
+   "website": "https://wandb.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Arize AI",
+   "website": "https://arize.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Temporal",
+   "website": "https://temporal.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Neon",
+   "website": "https://neon.tech",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "PlanetScale",
+   "website": "https://planetscale.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Clerk",
+   "website": "https://clerk.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Resend",
+   "website": "https://resend.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Inngest",
+   "website": "https://inngest.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Browserbase",
+   "website": "https://browserbase.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "E2B",
+   "website": "https://e2b.dev",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Daytona",
+   "website": "https://daytona.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Warp",
+   "website": "https://warp.dev",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Zed",
+   "website": "https://zed.dev",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Raycast",
+   "website": "https://raycast.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Mintlify",
+   "website": "https://mintlify.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Gamma",
+   "website": "https://gamma.app",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Tome",
+   "website": "https://tome.app",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Descript",
+   "website": "https://descript.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Captions",
+   "website": "https://captions.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Pika",
+   "website": "https://pika.art",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Suno",
+   "website": "https://suno.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Character AI",
+   "website": "https://character.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Liquid AI",
+   "website": "https://liquid.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Cartesia",
+   "website": "https://cartesia.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Vapi",
+   "website": "https://vapi.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Retell AI",
+   "website": "https://retellai.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Bland AI",
+   "website": "https://bland.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Hume AI",
+   "website": "https://hume.ai",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Rippling",
+   "website": "https://rippling.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Mercury",
+   "website": "https://mercury.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Brex",
+   "website": "https://brex.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Airwallex",
+   "website": "https://airwallex.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Rho",
+   "website": "https://rho.co",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Pilot",
+   "website": "https://pilot.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Vanta",
+   "website": "https://vanta.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Drata",
+   "website": "https://drata.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Wiz",
+   "website": "https://wiz.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Chainguard",
+   "website": "https://chainguard.dev",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Semgrep",
+   "website": "https://semgrep.dev",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Grafana Labs",
+   "website": "https://grafana.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Sentry",
+   "website": "https://sentry.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Hightouch",
+   "website": "https://hightouch.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "dbt Labs",
+   "website": "https://getdbt.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Fivetran",
+   "website": "https://fivetran.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Airbyte",
+   "website": "https://airbyte.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Dagster",
+   "website": "https://dagster.io",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Motherduck",
+   "website": "https://motherduck.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "ClickHouse",
+   "website": "https://clickhouse.com",
+   "ecosystem": "Global VC"
+  },
+  {
+   "name": "Sarvam AI",
+   "website": "https://sarvam.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Krutrim",
+   "website": "https://olakrutrim.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Atlan",
+   "website": "https://atlan.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Hasura",
+   "website": "https://hasura.io",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Postman",
+   "website": "https://postman.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "BrowserStack",
+   "website": "https://browserstack.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Chargebee",
+   "website": "https://chargebee.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Zepto",
+   "website": "https://zeptonow.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "CRED",
+   "website": "https://cred.club",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Razorpay",
+   "website": "https://razorpay.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Jar",
+   "website": "https://myjar.app",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Fi Money",
+   "website": "https://fi.money",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Jupiter",
+   "website": "https://jupiter.money",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Slice",
+   "website": "https://sliceit.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Smallcase",
+   "website": "https://smallcase.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Rupeek",
+   "website": "https://rupeek.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Khatabook",
+   "website": "https://khatabook.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Plum",
+   "website": "https://plumhq.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Even Healthcare",
+   "website": "https://even.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Pocket FM",
+   "website": "https://pocketfm.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Kuku FM",
+   "website": "https://kukufm.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Bolna",
+   "website": "https://bolna.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Composio",
+   "website": "https://composio.dev",
+   "ecosystem": "India"
+  },
+  {
+   "name": "TrueFoundry",
+   "website": "https://truefoundry.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "SigNoz",
+   "website": "https://signoz.io",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Gupshup",
+   "website": "https://gupshup.io",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Haptik",
+   "website": "https://haptik.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Yellow.ai",
+   "website": "https://yellow.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Uniphore",
+   "website": "https://uniphore.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Observe.AI",
+   "website": "https://observe.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Rocketlane",
+   "website": "https://rocketlane.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Zluri",
+   "website": "https://zluri.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Spyne",
+   "website": "https://spyne.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Nurix AI",
+   "website": "https://nurix.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Sprinto",
+   "website": "https://sprinto.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Scaler",
+   "website": "https://scaler.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Physics Wallah",
+   "website": "https://pw.live",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Licious",
+   "website": "https://licious.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Rapido",
+   "website": "https://rapido.bike",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Porter",
+   "website": "https://porter.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Shiprocket",
+   "website": "https://shiprocket.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Juspay",
+   "website": "https://juspay.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "M2P Fintech",
+   "website": "https://m2pfintech.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Setu",
+   "website": "https://setu.co",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Leap Finance",
+   "website": "https://leapfinance.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Snitch",
+   "website": "https://snitch.co.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "boAt",
+   "website": "https://boat-lifestyle.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Mamaearth",
+   "website": "https://mamaearth.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Sugar Cosmetics",
+   "website": "https://sugarcosmetics.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "The Whole Truth",
+   "website": "https://thewholetruthfoods.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Rebel Foods",
+   "website": "https://rebelfoods.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Cars24",
+   "website": "https://cars24.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Spinny",
+   "website": "https://spinny.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Dezerv",
+   "website": "https://dezerv.in",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Jumbotail",
+   "website": "https://jumbotail.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Kirana Club",
+   "website": "https://kiranaclub.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Exotel",
+   "website": "https://exotel.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Skit.ai",
+   "website": "https://skit.ai",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Mad Street Den",
+   "website": "https://madstreetden.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Ema",
+   "website": "https://ema.co",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Giga",
+   "website": "https://gigaml.com",
+   "ecosystem": "India"
+  },
+  {
+   "name": "Neysa",
+   "website": "https://neysa.ai",
+   "ecosystem": "India"
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seedline: live roles at freshly funded startups</title>
+  <meta name="description" content="Live roles at YC and recently funded startups, pulled straight from their job boards every 6 hours. Filter by experience, India eligibility, remote scope and track.">
+  <meta property="og:title" content="Seedline: live roles at freshly funded startups">
+  <meta property="og:description" content="Every role comes straight from the company's own job board, refreshed every 6 hours.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0d1210" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f6f7f5" media="(prefers-color-scheme: light)">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="alternate" type="application/rss+xml" title="Seedline new roles" href="data/feed.xml">
+  <link rel="preload" href="assets/fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="data/radar.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try { const t = localStorage.getItem("seedline:theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#results">Skip to results</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="./" aria-label="Seedline home">
+        <img src="assets/icon.svg" alt="" width="26" height="26">
+        <span>Seedline</span>
+      </a>
+      <nav class="tabs" aria-label="Views">
+        <button class="tab" data-view="roles" aria-current="page">Roles</button>
+        <button class="tab" data-view="companies">Companies</button>
+        <button class="tab" data-view="funding">Funding</button>
+        <button class="tab" data-view="saved">Saved <span class="count" id="saved-count">0</span></button>
+      </nav>
+      <div class="top-actions">
+        <span class="synced" id="synced" title="Last sync"></span>
+        <a class="icon-btn" href="https://github.com/biswajeetdev/seedline" aria-label="Source on GitHub"><i class="ph ph-github-logo"></i></a>
+        <button class="icon-btn" id="theme" aria-label="Toggle dark mode"><i class="ph ph-moon"></i></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro wrap">
+      <div class="intro-copy">
+        <h1>Live roles at startups that just raised.</h1>
+        <p>Pulled straight from each company's own job board every 6 hours. No reposts, no expired listings.</p>
+      </div>
+      <dl class="stats" id="stats" aria-label="Current totals">
+        <div><dt>Open roles</dt><dd data-stat="jobs">-</dd></div>
+        <div><dt>Companies hiring</dt><dd data-stat="companies_hiring">-</dd></div>
+        <div><dt>Job boards read</dt><dd data-stat="boards">-</dd></div>
+        <div><dt>Funding rounds</dt><dd data-stat="funding_rounds">-</dd></div>
+      </dl>
+    </section>
+
+    <div class="wrap layout">
+      <aside class="filters" id="filters" aria-label="Filters">
+        <div class="filters-head">
+          <h2>Filters</h2>
+          <button class="link-btn" id="clear">Clear all</button>
+          <button class="icon-btn only-mobile" id="close-filters" aria-label="Close filters"><i class="ph ph-x"></i></button>
+        </div>
+        <div id="facets"></div>
+        <button class="primary only-mobile" id="apply-filters">Show results</button>
+      </aside>
+
+      <section class="results" id="results" aria-labelledby="results-title">
+        <div class="searchbar">
+          <label class="search">
+            <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+            <span class="sr">Search roles, companies or skills</span>
+            <input id="q" type="search" placeholder="Search roles, companies, skills" autocomplete="off">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <button class="ghost only-mobile" id="open-filters"><i class="ph ph-sliders-horizontal"></i> Filters <span class="count" id="filter-count"></span></button>
+        </div>
+        <div class="presets" id="presets" role="group" aria-label="Quick filters"></div>
+        <div class="results-head">
+          <h2 id="results-title" aria-live="polite"><span id="result-count">Loading roles</span></h2>
+          <div class="results-tools">
+            <label class="sort"><span class="sr">Sort by</span>
+              <select id="sort">
+                <option value="new">Newest first</option>
+                <option value="years">Least experience</option>
+                <option value="company">Company A to Z</option>
+              </select>
+            </label>
+            <button class="ghost" id="export" title="Download the filtered list as CSV"><i class="ph ph-download-simple"></i><span>CSV</span></button>
+          </div>
+        </div>
+        <div id="list" class="list"></div>
+        <div id="more-sentinel"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div>
+        <h2>Where this comes from</h2>
+        <p>Companies are gathered from YC's public directory, 13 funding-news feeds, Hacker News "Who is hiring", and a curated list of funded startups. Roles are read from Ashby, Greenhouse, Lever, Workable, Recruitee, SmartRecruiters and Keka boards, so every listing was open at the last sync.</p>
+      </div>
+      <div>
+        <h2>Take it with you</h2>
+        <ul class="plain">
+          <li><a href="data/jobs.csv"><i class="ph ph-file-csv"></i> All roles as CSV</a></li>
+          <li><a href="data/feed.xml"><i class="ph ph-rss"></i> RSS of new roles</a></li>
+          <li><a href="https://github.com/biswajeetdev/seedline"><i class="ph ph-github-logo"></i> Source and data on GitHub</a></li>
+        </ul>
+      </div>
+      <p class="credit">Inspired by and building on <a href="https://github.com/hemant2ai/Freshly-Funded-Startups-Hiring">Freshly Funded Startups Radar</a> by hemant2ai (MIT). Experience and location fields are parsed from the listing text, so check the posting before you apply.</p>
+    </div>
+  </footer>
+
+  <dialog id="detail" class="detail" aria-labelledby="detail-title"></dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
