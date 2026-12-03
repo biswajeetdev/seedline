@@ -138,6 +138,15 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "aikidosecurity": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "rejected": {
+   "ats": "recruitee",
+   "slug": "aikidosecurity"
+  },
+  "slug": ""
+ },
  "ainwater": {
   "ats": "",
   "checked": "2026-11-30",
@@ -238,6 +247,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "altairindustries": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "altur": {
   "ats": "",
   "checked": "2026-11-30",
@@ -301,6 +315,11 @@
  "antigen": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "anubalfusion": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "apolink": {
@@ -723,6 +742,15 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "blackbirdhealth": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "rejected": {
+   "ats": "greenhouse",
+   "slug": "blackbirdhealth"
+  },
+  "slug": ""
+ },
  "blacksmith": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -907,6 +935,11 @@
   "ats": "greenhouse",
   "checked": "2026-11-30",
   "slug": "burnt"
+ },
+ "cactus": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
  },
  "cairhealth": {
   "ats": "",
@@ -1312,6 +1345,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "constant": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "contextdev": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -1345,6 +1383,11 @@
  "copperlane": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "copycatai": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "corelayer": {
@@ -1455,6 +1498,11 @@
  "curacel": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "cymbiotika": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "dagster": {
@@ -1887,6 +1935,11 @@
   "checked": "2026-11-30",
   "slug": "factory"
  },
+ "farmart": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "fenrockai": {
   "ats": "",
   "checked": "2026-11-30",
@@ -1926,6 +1979,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "finni-health"
+ },
+ "finnishmedtechaskelhealthcare": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
  },
  "finnyai": {
   "ats": "ashby",
@@ -2037,6 +2095,16 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "flymedia": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
+ "folsomai": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "forge": {
   "ats": "",
   "checked": "2026-11-30",
@@ -2045,6 +2113,16 @@
  "forgeautomation": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "formernazara": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
+ "fort": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "fortunahealth": {
@@ -2081,6 +2159,11 @@
   "ats": "",
   "checked": "2026-12-01",
   "slug": ""
+ },
+ "frontiercomputing": {
+  "ats": "ashby",
+  "checked": "2026-12-03",
+  "slug": "frontier"
  },
  "furtherai": {
   "ats": "ashby",
@@ -2807,6 +2890,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "justoken": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "juxta": {
   "ats": "",
   "checked": "2026-11-30",
@@ -2850,6 +2938,11 @@
  "keye": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "khal": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "khatabook": {
@@ -3271,6 +3364,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "mantlemachines": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "manufact": {
   "ats": "",
   "checked": "2026-11-30",
@@ -3521,6 +3619,11 @@
   "checked": "2026-11-30",
   "slug": "nango"
  },
+ "nanos": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "nautilus": {
   "ats": "",
   "checked": "2026-11-30",
@@ -3744,6 +3847,11 @@
  "omnistrate": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "onde": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "ondeckai": {
@@ -5251,6 +5359,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "substrate": {
+  "ats": "ashby",
+  "checked": "2026-12-03",
+  "slug": "substrate"
+ },
  "sugarcosmetics": {
   "ats": "",
   "checked": "2026-11-30",
@@ -5274,6 +5387,11 @@
  "superpowersmobility": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "suprema": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "surebright": {
@@ -5476,6 +5594,11 @@
   "checked": "2026-11-30",
   "slug": "thundercompute"
  },
+ "tinfoil": {
+  "ats": "greenhouse",
+  "checked": "2026-12-03",
+  "slug": "tinfoil"
+ },
  "togetherai": {
   "ats": "greenhouse",
   "checked": "2026-11-30",
@@ -5536,6 +5659,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "travelstack": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
+ },
  "trayd": {
   "ats": "",
   "checked": "2026-11-30",
@@ -5550,6 +5678,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "runtrellis"
+ },
+ "troweprice": {
+  "ats": "",
+  "checked": "2026-12-03",
+  "slug": ""
  },
  "truebiz": {
   "ats": "",
@@ -5675,6 +5808,11 @@
   "ats": "",
   "checked": "2026-11-30",
   "slug": ""
+ },
+ "upstream": {
+  "ats": "workable",
+  "checked": "2026-12-03",
+  "slug": "upstream"
  },
  "usul": {
   "ats": "ashby",
@@ -5951,6 +6089,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "whitespace": {
+  "ats": "greenhouse",
+  "checked": "2026-12-03",
+  "slug": "whitespace"
+ },
  "willow": {
   "ats": "",
   "checked": "2026-11-30",
@@ -6119,6 +6262,11 @@
  "zolvo": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "zrichsplanted": {
+  "ats": "",
+  "checked": "2026-12-03",
   "slug": ""
  },
  "zudo": {
