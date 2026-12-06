@@ -4374,6 +4374,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "praxisrobotics": {
+  "ats": "ashby",
+  "checked": "2026-12-06",
+  "slug": "praxisrobotics"
+ },
  "preload": {
   "ats": "greenhouse",
   "checked": "2026-11-30",
