@@ -402,6 +402,11 @@
   "checked": "2026-11-30",
   "slug": "arizeai"
  },
+ "arkleenergy": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "arloindustries": {
   "ats": "",
   "checked": "2026-11-30",
@@ -1475,6 +1480,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "covera": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "coveragecat": {
   "ats": "",
   "checked": "2026-11-30",
@@ -1538,6 +1548,11 @@
  "curacel": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "curefoods": {
+  "ats": "",
+  "checked": "2026-12-08",
   "slug": ""
  },
  "cymbiotika": {
@@ -1805,6 +1820,16 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "earthenenergy": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
+ "ecozen": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "edenrobotics": {
   "ats": "",
   "checked": "2026-11-30",
@@ -2010,6 +2035,11 @@
   "checked": "2026-11-30",
   "slug": "figure"
  },
+ "financialdatasets": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "finku": {
   "ats": "",
   "checked": "2026-11-30",
@@ -2164,6 +2194,11 @@
   "ats": "",
   "checked": "2026-11-30",
   "slug": ""
+ },
+ "formal": {
+  "ats": "ashby",
+  "checked": "2026-12-08",
+  "slug": "formal"
  },
  "formernazara": {
   "ats": "",
@@ -2745,6 +2780,16 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "incred": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
+ "incredholdings": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "indemni": {
   "ats": "",
   "checked": "2026-11-30",
@@ -2828,6 +2873,11 @@
  "inqase": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "inrevenuecapital": {
+  "ats": "",
+  "checked": "2026-12-08",
   "slug": ""
  },
  "intelligencefactory": {
@@ -3719,6 +3769,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "navi": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "navierai": {
   "ats": "",
   "checked": "2026-11-30",
@@ -3928,6 +3983,11 @@
   "ats": "",
   "checked": "2026-11-30",
   "slug": ""
+ },
+ "olympusauto": {
+  "ats": "ashby",
+  "checked": "2026-12-08",
+  "slug": "olympus"
  },
  "omnistrate": {
   "ats": "",
@@ -4318,6 +4378,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "pinecone"
+ },
+ "pinkdx": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
  },
  "piramidal": {
   "ats": "",
@@ -4964,6 +5029,11 @@
   "checked": "2026-11-30",
   "slug": "ryvn"
  },
+ "sachinbansalsnavi": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "safetykit": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -5010,6 +5080,11 @@
   "slug": ""
  },
  "saucevc": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
+ "sauna": {
   "ats": "",
   "checked": "2026-12-08",
   "slug": ""
@@ -5142,6 +5217,11 @@
  "shortloop": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "shravinbhartimittalsunbound": {
+  "ats": "",
+  "checked": "2026-12-08",
   "slug": ""
  },
  "shuttlecentral": {
@@ -6109,6 +6189,11 @@
   "checked": "2026-11-30",
   "slug": "vitalize"
  },
+ "vivacetherapeutics": {
+  "ats": "",
+  "checked": "2026-12-08",
+  "slug": ""
+ },
  "voiceos": {
   "ats": "",
   "checked": "2026-11-30",
@@ -6233,6 +6318,11 @@
   "ats": "",
   "checked": "2026-11-30",
   "slug": ""
+ },
+ "whitecircle": {
+  "ats": "ashby",
+  "checked": "2026-12-08",
+  "slug": "whitecircle"
  },
  "whitespace": {
   "ats": "greenhouse",
