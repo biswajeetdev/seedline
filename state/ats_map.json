@@ -3451,7 +3451,7 @@
  },
  "loftyinccapital": {
   "ats": "",
-  "checked": "2026-12-01",
+  "checked": "2026-12-12",
   "slug": ""
  },
  "logical": {
@@ -5217,6 +5217,11 @@
  "samoraai": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "sandbase": {
+  "ats": "",
+  "checked": "2026-12-12",
   "slug": ""
  },
  "sant": {
