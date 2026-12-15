@@ -292,6 +292,11 @@
   "checked": "2026-12-10",
   "slug": ""
  },
+ "americanindustrialpartners": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
+ },
  "andromedasurgical": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -507,6 +512,16 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "astrm": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
+ },
+ "astrmintelligencelabs": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
+ },
  "astrobase": {
   "ats": "",
   "checked": "2026-11-30",
@@ -534,7 +549,7 @@
  },
  "atlia": {
   "ats": "",
-  "checked": "2026-12-04",
+  "checked": "2026-12-15",
   "slug": ""
  },
  "atomberg": {
@@ -674,7 +689,7 @@
  },
  "averyiq": {
   "ats": "",
-  "checked": "2026-12-04",
+  "checked": "2026-12-15",
   "slug": ""
  },
  "aviaryai": {
@@ -1030,6 +1045,11 @@
   "ats": "greenhouse",
   "checked": "2026-11-30",
   "slug": "burnt"
+ },
+ "byohm": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
  },
  "cactus": {
   "ats": "",
@@ -1397,7 +1417,7 @@
  },
  "colony": {
   "ats": "",
-  "checked": "2026-12-04",
+  "checked": "2026-12-15",
   "slug": ""
  },
  "comena": {
@@ -1555,6 +1575,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "countrydelight": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
+ },
  "cova": {
   "ats": "",
   "checked": "2026-12-11",
@@ -1603,6 +1628,11 @@
  "crediblex": {
   "ats": "",
   "checked": "2026-12-10",
+  "slug": ""
+ },
+ "cremecastle": {
+  "ats": "",
+  "checked": "2026-12-15",
   "slug": ""
  },
  "crowdvolt": {
@@ -3180,6 +3210,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "kara": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
+ },
  "karumi": {
   "ats": "",
   "checked": "2026-12-11",
@@ -3811,7 +3846,7 @@
  },
  "miracle": {
   "ats": "",
-  "checked": "2026-12-04",
+  "checked": "2026-12-15",
   "slug": ""
  },
  "misolabs": {
@@ -4008,6 +4043,11 @@
   "checked": "2026-12-01",
   "slug": ""
  },
+ "neuralwatt": {
+  "ats": "ashby",
+  "checked": "2026-12-15",
+  "slug": "neuralwatt"
+ },
  "neuromorphic": {
   "ats": "",
   "checked": "2026-12-11",
@@ -4142,6 +4182,11 @@
   "ats": "greenhouse",
   "checked": "2026-11-30",
   "slug": "nurix"
+ },
+ "nyramedical": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
  },
  "o3security": {
   "ats": "",
@@ -4768,6 +4813,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "probus": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
+ },
  "proceptioninc": {
   "ats": "",
   "checked": "2026-12-11",
@@ -4975,7 +5025,7 @@
  },
  "reason": {
   "ats": "",
-  "checked": "2026-12-04",
+  "checked": "2026-12-15",
   "slug": ""
  },
  "reasonmachines": {
@@ -5617,6 +5667,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "sola"
+ },
+ "solara": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
  },
  "solidroad": {
   "ats": "ashby",
@@ -6298,6 +6353,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "unmannd": {
+  "ats": "",
+  "checked": "2026-12-15",
+  "slug": ""
+ },
  "unravelcarbon": {
   "ats": "",
   "checked": "2026-12-11",
@@ -6796,6 +6856,11 @@
  "ziina": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "zinco": {
+  "ats": "",
+  "checked": "2026-12-15",
   "slug": ""
  },
  "zippy": {
