@@ -297,6 +297,16 @@
   "checked": "2026-12-15",
   "slug": ""
  },
+ "amfi": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
+ "amorphous": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "andromedasurgical": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -762,6 +772,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "bancame": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "baseten": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -1046,9 +1061,19 @@
   "checked": "2026-11-30",
   "slug": "burnt"
  },
+ "bviotechnology": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "byohm": {
   "ats": "",
   "checked": "2026-12-15",
+  "slug": ""
+ },
+ "c1do1": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "cactus": {
@@ -1059,6 +1084,11 @@
  "cairhealth": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "calcore": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "calltree": {
@@ -1194,6 +1224,11 @@
  "celltype": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "centercheck": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "cercli": {
@@ -1900,6 +1935,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "doppel": {
+  "ats": "ashby",
+  "checked": "2026-12-16",
+  "slug": "doppel"
+ },
  "dots": {
   "ats": "greenhouse",
   "checked": "2026-11-30",
@@ -1943,6 +1983,11 @@
  "dynamoai": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "dynolt": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "e2e": {
@@ -2015,6 +2060,11 @@
   "checked": "2026-11-30",
   "slug": "electricair"
  },
+ "elephas": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "elevate": {
   "ats": "",
   "checked": "2026-12-11",
@@ -2080,6 +2130,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "equitylink": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "ergo": {
   "ats": "",
   "checked": "2026-12-11",
@@ -2127,7 +2182,7 @@
  },
  "experientiallabs": {
   "ats": "",
-  "checked": "2026-12-05",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "ezstays": {
@@ -2410,6 +2465,11 @@
   "checked": "2026-12-03",
   "slug": "frontier"
  },
+ "fullcast": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "furtherai": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -2573,6 +2633,11 @@
  "graduated": {
   "ats": "",
   "checked": "2026-12-02",
+  "slug": ""
+ },
+ "granaai": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "granola": {
@@ -3015,6 +3080,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "inletsai": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "inlooprobotics": {
   "ats": "",
   "checked": "2026-11-30",
@@ -3090,6 +3160,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "ionkraft": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "ironledgerai": {
   "ats": "",
   "checked": "2026-12-11",
@@ -3153,6 +3228,11 @@
  "jumbotail": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "jumpad": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "juno": {
@@ -3749,6 +3829,11 @@
   "checked": "2026-11-30",
   "slug": "mem0"
  },
+ "mentiora": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "mercadolivre": {
   "ats": "",
   "checked": "2026-11-30",
@@ -3792,6 +3877,11 @@
  "metalware": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "metari": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "meticulate": {
@@ -4688,6 +4778,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "plushmiles": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "pluto": {
   "ats": "",
   "checked": "2026-12-11",
@@ -4906,6 +5001,11 @@
  "qfex": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "qitech": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "qpiai": {
@@ -5643,6 +5743,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "smirkhealth": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "smooth": {
   "ats": "",
   "checked": "2026-12-11",
@@ -5727,6 +5832,11 @@
   "ats": "greenhouse",
   "checked": "2026-11-30",
   "slug": "spaceium"
+ },
+ "spacerelays": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
  },
  "spade": {
   "ats": "ashby",
@@ -6113,6 +6223,11 @@
   "checked": "2026-12-10",
   "slug": ""
  },
+ "thekerbackerkiboventures": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "theorem": {
   "ats": "",
   "checked": "2026-12-11",
@@ -6271,6 +6386,11 @@
  "trueclaim": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "trueengage": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "trueplace": {
@@ -6766,6 +6886,11 @@
  "yodawy": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "yonder": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "yondu": {
