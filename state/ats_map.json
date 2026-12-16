@@ -212,6 +212,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "aldro": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "alex": {
   "ats": "recruitee",
   "checked": "2026-11-30",
@@ -230,6 +235,11 @@
  "alguna": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "alkali": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "alliahealth": {
@@ -801,6 +811,11 @@
   "ats": "greenhouse",
   "checked": "2026-11-30",
   "slug": "beam"
+ },
+ "beesafeai": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
  },
  "beforehealth": {
   "ats": "",
@@ -1920,6 +1935,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "docket": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "docurahealth": {
   "ats": "",
   "checked": "2026-12-11",
@@ -2242,7 +2262,7 @@
  },
  "finku": {
   "ats": "",
-  "checked": "2026-11-30",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "finn": {
@@ -2519,6 +2539,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "generalastronautics"
+ },
+ "genworkshealth": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
  },
  "getasap": {
   "ats": "",
@@ -3213,6 +3238,11 @@
  "jinba": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "jinko": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "juicebox": {
@@ -4218,6 +4248,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "novelcare": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "novig": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -4272,6 +4307,11 @@
   "ats": "greenhouse",
   "checked": "2026-11-30",
   "slug": "nurix"
+ },
+ "nuveen": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
  },
  "nyramedical": {
   "ats": "",
@@ -5083,6 +5123,11 @@
   "checked": "2026-12-02",
   "slug": ""
  },
+ "rapidflare": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "rapido": {
   "ats": "",
   "checked": "2026-12-11",
@@ -5838,6 +5883,11 @@
   "checked": "2026-12-16",
   "slug": ""
  },
+ "spacexalum": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
+ },
  "spade": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -5947,6 +5997,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "starforge"
+ },
+ "statular": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
  },
  "steinmetz": {
   "ats": "",
@@ -6077,6 +6132,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "sygaldry-technologies"
+ },
+ "synapsesemiconductor": {
+  "ats": "",
+  "checked": "2026-12-16",
+  "slug": ""
  },
  "synthesia": {
   "ats": "ashby",
@@ -6736,6 +6796,11 @@
  "vuon": {
   "ats": "",
   "checked": "2026-11-30",
+  "slug": ""
+ },
+ "vyomic": {
+  "ats": "",
+  "checked": "2026-12-16",
   "slug": ""
  },
  "waddlelabs": {
