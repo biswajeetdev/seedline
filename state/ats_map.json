@@ -472,6 +472,21 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "arthaindiaventures": {
+  "ats": "",
+  "checked": "2026-12-17",
+  "slug": ""
+ },
+ "arthaventurefund": {
+  "ats": "",
+  "checked": "2026-12-17",
+  "slug": ""
+ },
+ "arthaventurefundii": {
+  "ats": "",
+  "checked": "2026-12-17",
+  "slug": ""
+ },
  "artie": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -1985,6 +2000,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "dripclub": {
+  "ats": "",
+  "checked": "2026-12-17",
+  "slug": ""
+ },
  "drymerge": {
   "ats": "",
   "checked": "2026-12-11",
@@ -2263,6 +2283,11 @@
  "financialdatasets": {
   "ats": "",
   "checked": "2026-12-08",
+  "slug": ""
+ },
+ "fincfriends": {
+  "ats": "",
+  "checked": "2026-12-17",
   "slug": ""
  },
  "finku": {
@@ -3043,6 +3068,11 @@
  "inbuild": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "incoresemiconductors": {
+  "ats": "",
+  "checked": "2026-12-17",
   "slug": ""
  },
  "incred": {
@@ -4838,6 +4868,11 @@
   "checked": "2026-12-16",
   "slug": ""
  },
+ "plutasai": {
+  "ats": "",
+  "checked": "2026-12-17",
+  "slug": ""
+ },
  "pluto": {
   "ats": "",
   "checked": "2026-12-11",
@@ -5541,6 +5576,11 @@
  "saucevc": {
   "ats": "",
   "checked": "2026-12-08",
+  "slug": ""
+ },
+ "saudiarabiasmnzil": {
+  "ats": "",
+  "checked": "2026-12-17",
   "slug": ""
  },
  "sauna": {
