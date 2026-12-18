@@ -981,6 +981,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "blumeventures": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "blunom": {
   "ats": "",
   "checked": "2026-12-02",
@@ -3709,6 +3714,11 @@
   "checked": "2026-11-30",
   "slug": "limrun"
  },
+ "lionsbot": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "liquidai": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -5121,6 +5131,11 @@
  "proximitty": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "prozo": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "pulse": {
@@ -6981,6 +6996,11 @@
  "wayline": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "wealthq": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "weave": {
