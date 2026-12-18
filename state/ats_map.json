@@ -382,6 +382,11 @@
   "checked": "2026-11-30",
   "slug": "apollo"
  },
+ "appliedelectrodynamicsinc": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "apten": {
   "ats": "",
   "checked": "2026-12-11",
@@ -2635,6 +2640,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "glasskube": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "glean": {
   "ats": "",
   "checked": "2026-12-11",
@@ -3298,6 +3308,11 @@
  "jewelbox": {
   "ats": "",
   "checked": "2026-12-17",
+  "slug": ""
+ },
+ "jflehmancompany": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "jinba": {
@@ -4485,7 +4500,7 @@
  },
  "opalitehealth": {
   "ats": "",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "open": {
@@ -5180,7 +5195,7 @@
  },
  "radical": {
   "ats": "",
-  "checked": "2026-12-07",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "rainbrand": {
@@ -6063,6 +6078,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "sprites": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "spur": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -6181,6 +6201,11 @@
  "sugarcosmetics": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "sugarfit": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "sunflower": {
