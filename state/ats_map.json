@@ -262,6 +262,11 @@
   "checked": "2026-11-30",
   "slug": ""
  },
+ "allugg": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "allusai": {
   "ats": "",
   "checked": "2026-12-11",
@@ -912,6 +917,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "biowingstherapeutics": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "blackbirdhealth": {
   "ats": "",
   "checked": "2026-12-03",
@@ -1155,6 +1165,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "cambio"
+ },
+ "candela": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
  },
  "candle": {
   "ats": "",
@@ -2375,6 +2390,11 @@
   "checked": "2026-11-30",
   "slug": "fireworks"
  },
+ "firstgames": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "firstwork": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -2463,6 +2483,11 @@
  "folsomai": {
   "ats": "",
   "checked": "2026-12-03",
+  "slug": ""
+ },
+ "fonder": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "forge": {
@@ -4153,6 +4178,11 @@
   "checked": "2026-11-30",
   "slug": "mosaic"
  },
+ "motai": {
+  "ats": "",
+  "checked": "2026-12-18",
+  "slug": ""
+ },
  "motherduck": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -4436,6 +4466,11 @@
  "ocularai": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "oddness": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "offdeal": {
@@ -5011,6 +5046,11 @@
  "powder": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "pragma": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "prana": {
@@ -7056,6 +7096,11 @@
  "wingmanlaw": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "withover1": {
+  "ats": "",
+  "checked": "2026-12-18",
   "slug": ""
  },
  "wiz": {
