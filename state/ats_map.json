@@ -1061,6 +1061,11 @@
   "checked": "2026-12-11",
   "slug": ""
  },
+ "brickwise": {
+  "ats": "",
+  "checked": "2026-12-19",
+  "slug": ""
+ },
  "brighterway": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -1702,7 +1707,7 @@
  },
  "covera": {
   "ats": "",
-  "checked": "2026-12-08",
+  "checked": "2026-12-19",
   "slug": ""
  },
  "coveragecat": {
@@ -2327,7 +2332,7 @@
  },
  "financialdatasets": {
   "ats": "",
-  "checked": "2026-12-08",
+  "checked": "2026-12-19",
   "slug": ""
  },
  "fincfriends": {
@@ -3792,6 +3797,11 @@
  "loopfour": {
   "ats": "",
   "checked": "2026-12-11",
+  "slug": ""
+ },
+ "loops": {
+  "ats": "",
+  "checked": "2026-12-19",
   "slug": ""
  },
  "lovable": {
@@ -5700,7 +5710,7 @@
  },
  "sauna": {
   "ats": "",
-  "checked": "2026-12-08",
+  "checked": "2026-12-19",
   "slug": ""
  },
  "savatrustcompany": {
@@ -6391,6 +6401,11 @@
  "tapstitch": {
   "ats": "",
   "checked": "2026-12-10",
+  "slug": ""
+ },
+ "taskgenieblumeventures": {
+  "ats": "",
+  "checked": "2026-12-19",
   "slug": ""
  },
  "tasklet": {
