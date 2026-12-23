@@ -2181,6 +2181,11 @@
   "checked": "2026-12-22",
   "slug": ""
  },
+ "einride": {
+  "ats": "",
+  "checked": "2026-12-23",
+  "slug": ""
+ },
  "ekho": {
   "ats": "",
   "checked": "2026-12-22",
@@ -2514,6 +2519,11 @@
  "floot": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "florin": {
+  "ats": "",
+  "checked": "2026-12-23",
   "slug": ""
  },
  "flowscope": {
@@ -3054,6 +3064,11 @@
  "hippocraticai": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "hocco": {
+  "ats": "",
+  "checked": "2026-12-23",
   "slug": ""
  },
  "hockeystack": {
@@ -3857,7 +3872,7 @@
  },
  "loftyinccapital": {
   "ats": "",
-  "checked": "2026-12-12",
+  "checked": "2026-12-23",
   "slug": ""
  },
  "logical": {
@@ -7062,6 +7077,11 @@
  "verniussystemsinc": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "verno": {
+  "ats": "",
+  "checked": "2026-12-23",
   "slug": ""
  },
  "versable": {
