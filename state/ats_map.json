@@ -804,7 +804,7 @@
  },
  "axal": {
   "ats": "",
-  "checked": "2026-12-14",
+  "checked": "2026-12-25",
   "slug": ""
  },
  "axiom": {
@@ -1188,7 +1188,7 @@
  },
  "cactus": {
   "ats": "",
-  "checked": "2026-12-14",
+  "checked": "2026-12-25",
   "slug": ""
  },
  "cairhealth": {
@@ -1638,7 +1638,7 @@
  },
  "constant": {
   "ats": "",
-  "checked": "2026-12-14",
+  "checked": "2026-12-25",
   "slug": ""
  },
  "constellationspace": {
@@ -1688,7 +1688,7 @@
  },
  "copycatai": {
   "ats": "",
-  "checked": "2026-12-14",
+  "checked": "2026-12-25",
   "slug": ""
  },
  "corelayer": {
@@ -4032,7 +4032,7 @@
  },
  "mantlemachines": {
   "ats": "",
-  "checked": "2026-12-14",
+  "checked": "2026-12-25",
   "slug": ""
  },
  "manufact": {
@@ -4607,6 +4607,11 @@
  "octapulse": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "octolaneai": {
+  "ats": "",
+  "checked": "2026-12-25",
   "slug": ""
  },
  "ocularai": {
@@ -6846,7 +6851,7 @@
  },
  "troweprice": {
   "ats": "",
-  "checked": "2026-12-14",
+  "checked": "2026-12-25",
   "slug": ""
  },
  "truebiz": {
