@@ -224,7 +224,7 @@
  },
  "aldro": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "alex": {
@@ -254,7 +254,7 @@
  },
  "alkali": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "alliahealth": {
@@ -879,7 +879,7 @@
  },
  "beesafeai": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "beforehealth": {
@@ -2063,7 +2063,7 @@
  },
  "docket": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "doctario": {
@@ -2353,7 +2353,7 @@
  },
  "experientiallabs": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "ezstays": {
@@ -2418,7 +2418,7 @@
  },
  "finku": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "finn": {
@@ -2976,6 +2976,11 @@
   "checked": "2026-11-30",
   "slug": "harbor"
  },
+ "harnessrouter": {
+  "ats": "",
+  "checked": "2026-12-27",
+  "slug": ""
+ },
  "harper": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -3463,7 +3468,7 @@
  },
  "jinko": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "juicebox": {
@@ -4536,7 +4541,7 @@
  },
  "novelcare": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "novig": {
@@ -6386,7 +6391,7 @@
  },
  "statular": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "steinmetz": {
@@ -6536,7 +6541,7 @@
  },
  "synapsesemiconductor": {
   "ats": "",
-  "checked": "2026-12-16",
+  "checked": "2026-12-27",
   "slug": ""
  },
  "synthesia": {
