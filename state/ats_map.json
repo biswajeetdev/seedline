@@ -1413,7 +1413,7 @@
  },
  "cifrato": {
   "ats": "",
-  "checked": "2026-12-17",
+  "checked": "2026-12-28",
   "slug": ""
  },
  "cinder": {
@@ -2716,6 +2716,11 @@
   "checked": "2026-12-22",
   "slug": ""
  },
+ "gauss": {
+  "ats": "",
+  "checked": "2026-12-28",
+  "slug": ""
+ },
  "generalastronautics": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -2843,7 +2848,7 @@
  },
  "gradon": {
   "ats": "",
-  "checked": "2026-12-17",
+  "checked": "2026-12-28",
   "slug": ""
  },
  "graduated": {
@@ -5241,7 +5246,7 @@
  },
  "prana": {
   "ats": "",
-  "checked": "2026-12-17",
+  "checked": "2026-12-28",
   "slug": ""
  },
  "prava": {
@@ -6404,6 +6409,11 @@
   "checked": "2026-12-01",
   "slug": ""
  },
+ "stilta": {
+  "ats": "ashby",
+  "checked": "2026-12-28",
+  "slug": "stilta"
+ },
  "stoa": {
   "ats": "",
   "checked": "2026-12-22",
@@ -6496,7 +6506,7 @@
  },
  "superunit": {
   "ats": "",
-  "checked": "2026-12-17",
+  "checked": "2026-12-28",
   "slug": ""
  },
  "suprema": {
@@ -6522,6 +6532,11 @@
  "swarababyproducts": {
   "ats": "",
   "checked": "2026-12-02",
+  "slug": ""
+ },
+ "swarmageddon": {
+  "ats": "",
+  "checked": "2026-12-28",
   "slug": ""
  },
  "sweep": {
@@ -6946,7 +6961,7 @@
  },
  "typewise": {
   "ats": "",
-  "checked": "2026-12-17",
+  "checked": "2026-12-28",
   "slug": ""
  },
  "ubicloud": {
@@ -7013,6 +7028,11 @@
   "ats": "ashby",
   "checked": "2026-11-30",
   "slug": "uplane"
+ },
+ "uppercase": {
+  "ats": "",
+  "checked": "2026-12-28",
+  "slug": ""
  },
  "upsolveai": {
   "ats": "",
@@ -7547,6 +7567,11 @@
  "zoomedo": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "zorba": {
+  "ats": "",
+  "checked": "2026-12-28",
   "slug": ""
  },
  "zouk": {
