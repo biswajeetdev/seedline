@@ -5539,6 +5539,11 @@
   "checked": "2026-12-22",
   "slug": ""
  },
+ "raysystems": {
+  "ats": "",
+  "checked": "2026-12-29",
+  "slug": ""
+ },
  "reacher": {
   "ats": "ashby",
   "checked": "2026-11-30",
@@ -6293,6 +6298,11 @@
   "ats": "",
   "checked": "2026-12-22",
   "slug": ""
+ },
+ "sourcerer": {
+  "ats": "ashby",
+  "checked": "2026-12-29",
+  "slug": "sourcerer"
  },
  "spaceiuminc": {
   "ats": "greenhouse",
