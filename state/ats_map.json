@@ -399,7 +399,7 @@
  },
  "appliedelectrodynamicsinc": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "apten": {
@@ -425,6 +425,11 @@
  "aravolta": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "archeansciences": {
+  "ats": "",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "archilabs": {
@@ -1966,6 +1971,11 @@
   "checked": "2026-12-22",
   "slug": ""
  },
+ "deepreachinc": {
+  "ats": "",
+  "checked": "2026-12-29",
+  "slug": ""
+ },
  "deeptrace": {
   "ats": "",
   "checked": "2026-12-22",
@@ -2588,7 +2598,7 @@
  },
  "fonder": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "forge": {
@@ -2783,7 +2793,7 @@
  },
  "glasskube": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "glean": {
@@ -3897,7 +3907,7 @@
  },
  "lionsbot": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "liquidai": {
@@ -4661,7 +4671,7 @@
  },
  "oddness": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "offdeal": {
@@ -4741,7 +4751,7 @@
  },
  "opalitehealth": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "open": {
@@ -5256,7 +5266,7 @@
  },
  "pragma": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "prana": {
@@ -5466,7 +5476,7 @@
  },
  "radical": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "rainbrand": {
@@ -6366,7 +6376,7 @@
  },
  "sprites": {
   "ats": "",
-  "checked": "2026-12-18",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "spur": {
@@ -7156,7 +7166,7 @@
  },
  "verdant": {
   "ats": "",
-  "checked": "2026-11-30",
+  "checked": "2026-12-29",
   "slug": ""
  },
  "verdun": {
