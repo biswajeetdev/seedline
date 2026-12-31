@@ -3982,7 +3982,7 @@
  },
  "lucaiq": {
   "ats": "",
-  "checked": "2026-12-20",
+  "checked": "2026-12-31",
   "slug": ""
  },
  "lucebox": {
@@ -4926,7 +4926,7 @@
  },
  "parabolicbio": {
   "ats": "",
-  "checked": "2026-12-20",
+  "checked": "2026-12-31",
   "slug": ""
  },
  "paradedb": {
@@ -5043,6 +5043,11 @@
   "ats": "ashby",
   "checked": "2026-12-10",
   "slug": "perimetercompute"
+ },
+ "peritai": {
+  "ats": "",
+  "checked": "2026-12-31",
+  "slug": ""
  },
  "permitflow": {
   "ats": "ashby",
@@ -5342,6 +5347,11 @@
  "procindex": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "procmart": {
+  "ats": "",
+  "checked": "2026-12-31",
   "slug": ""
  },
  "proliferate": {
@@ -7517,6 +7527,11 @@
  "yondu": {
   "ats": "",
   "checked": "2026-12-22",
+  "slug": ""
+ },
+ "yonedalabs": {
+  "ats": "",
+  "checked": "2026-12-31",
   "slug": ""
  },
  "youshift": {
