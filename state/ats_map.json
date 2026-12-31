@@ -462,6 +462,11 @@
   "checked": "2026-12-22",
   "slug": ""
  },
+ "arenko": {
+  "ats": "",
+  "checked": "2026-12-31",
+  "slug": ""
+ },
  "ariesglobal": {
   "ats": "ashby",
   "checked": "2026-12-01",
@@ -2141,6 +2146,11 @@
   "checked": "2026-12-17",
   "slug": ""
  },
+ "drivers4me": {
+  "ats": "",
+  "checked": "2026-12-31",
+  "slug": ""
+ },
  "drymerge": {
   "ats": "",
   "checked": "2026-12-22",
@@ -2654,6 +2664,11 @@
  "freefly": {
   "ats": "",
   "checked": "2026-12-14",
+  "slug": ""
+ },
+ "frenchmedtechimplanet": {
+  "ats": "",
+  "checked": "2026-12-31",
   "slug": ""
  },
  "fresco": {
@@ -6909,6 +6924,11 @@
   "checked": "2026-12-21",
   "slug": ""
  },
+ "tradomate": {
+  "ats": "",
+  "checked": "2026-12-31",
+  "slug": ""
+ },
  "trainloop": {
   "ats": "",
   "checked": "2026-12-22",
@@ -7287,6 +7307,11 @@
  "vivacetherapeutics": {
   "ats": "",
   "checked": "2026-12-08",
+  "slug": ""
+ },
+ "vocals": {
+  "ats": "",
+  "checked": "2026-12-31",
   "slug": ""
  },
  "voiceos": {
