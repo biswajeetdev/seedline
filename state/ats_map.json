@@ -105,9 +105,13 @@
   "slug": "agave"
  },
  "agency": {
-  "ats": "greenhouse",
+  "ats": "",
   "checked": "2027-01-02",
-  "slug": "agency"
+  "rejected": {
+   "ats": "greenhouse",
+   "slug": "agency"
+  },
+  "slug": ""
  },
  "agentcard": {
   "ats": "",
@@ -1463,9 +1467,13 @@
   "slug": "claimsorted"
  },
  "clara": {
-  "ats": "greenhouse",
+  "ats": "",
   "checked": "2027-01-02",
-  "slug": "clara"
+  "rejected": {
+   "ats": "greenhouse",
+   "slug": "clara"
+  },
+  "slug": ""
  },
  "clarion": {
   "ats": "ashby",
